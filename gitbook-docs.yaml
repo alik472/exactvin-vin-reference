@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: "ExactVIN Open VIN & Auction Reference"
+  structure:
+    - type: space
+      key: exactvin-docs
+      title: Documentation
+      path: docs
+      default: true
+      content:
+        directory: ./
